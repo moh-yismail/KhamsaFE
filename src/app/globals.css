@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #17130f;
+  --color-ink-soft: #4a4137;
+  --color-ink-muted: #786d5f;
+  --color-cream: #faf6ef;
+  --color-cream-2: #f3ecdf;
+  --color-sand: #e9dfcf;
+  --color-line: #e2d8c8;
+  --color-gold: #c2933a;
+  --color-gold-soft: #ead7ad;
+  --color-gold-deep: #966d21;
+  --color-green: #2f6b4f;
+  --color-green-soft: #dfeee3;
+  --color-red: #a33a2f;
+  --color-red-soft: #f5dfdb;
+
+  --font-display: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  ::selection {
+    background: var(--color-gold-soft);
+    color: var(--color-ink);
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    font-family: inherit;
+  }
+}
+
+@layer utilities {
+  .shadow-card {
+    box-shadow: 0 1px 0 rgba(23, 19, 15, 0.03), 0 18px 50px -30px rgba(23, 19, 15, 0.35);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
